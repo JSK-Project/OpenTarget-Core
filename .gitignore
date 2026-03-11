@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# runtime data
+*.pkl
+
+# local config
+config/exposure_override.json
+
+# logs
+*.log
+
+# virtualenv
+.venv/
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
